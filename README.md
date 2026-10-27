@@ -9,7 +9,7 @@
 <!-- Typing animation -->
 
 <a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2575FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+build+with+AI+%26+Automation+%F0%9F%A4%96;Learning+DSA%2C+Java+%26+Python+%F0%9F%93%9A;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2575FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+build+with+AI+%26+Automation+%F0%9F%A4%96;Building+AgentLedger+%E2%80%94+AI+cost+tracker;Learning+DSA%2C+Java+%26+Python+%F0%9F%93%9A;Always+learning%2C+always+building" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,6 +17,10 @@
 <!-- Social badges -->
 
 <a href="mailto:prathameshsawantsaegd@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://github.com/prathameshsawant6636"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://www.linkedin.com/in/pratamesh-sawant-056654327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a> <a href="https://github.com/prathameshsawant6636/prathameshsawant6636/raw/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-2575fc?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Internships-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white"/>
 
 </div>
 
@@ -32,15 +36,17 @@ Hey! I'm a 2nd year BCA student passionate about **AI & Automation**. Currently 
 name: Prathamesh Ramesh Sawant
 role: Computer Science Student (BCA)
 location: Maharashtra, India
-currently_learning: AI Tools, DSA, Java, Python, System Design
-ask_me_about: Java, Python, C++, SQL, DSA, AI Automation
+currently_building: AgentLedger (AI agent cost tracker)
+currently_learning: AI Tools, DSA, Java, Python, System Design, TypeScript
+ask_me_about: Java, Python, C++, SQL, DSA, AI Automation, Node.js
 fun_fact: I debug better with coffee ☕
 ```
 
 * 🌱 I'm currently learning **AI Tools & Automation, DSA, Java, Python, System Design**
+* 🔭 I'm currently building **AgentLedger**, an AI agent cost tracker
 * 👯 I'm looking to collaborate on **open-source AI/Automation projects and DSA practice repositories**
 * 🤔 I'm looking for help with **real-world AI automation projects and system design best practices**
-* 💬 Ask me about **Java, Python, C++, SQL, DSA, AI Automation**
+* 💬 Ask me about **Java, Python, C++, SQL, DSA, AI Automation, Node.js, TypeScript**
 * 📫 How to reach me: **[prathameshsawantsaegd@gmail.com](mailto:prathameshsawantsaegd@gmail.com)**
 * ⚡ Fun fact: **I turn coffee into code**
 
@@ -65,6 +71,40 @@ fun_fact: I debug better with coffee ☕
 
 <br/>
 
+## ⚡ Quick Stats
+
+<div align="center">
+
+| 🎓 Year | 🚀 Projects | 💻 Languages | 🔥 Focus |
+|:---:|:---:|:---:|:---:|
+| 2nd Year BCA | 2+ live | 6+ | AI & Automation |
+
+</div>
+
+<br/>
+
+## 🚀 Featured Project: AgentLedger
+
+<div align="center">
+
+### 🤖 AgentLedger — AI Agent Cost Tracker
+
+Track token usage and cost per project and developer, set monthly budgets, and get alerts when you go over. Includes a live dashboard with daily cost chart, top spenders and budget bars.
+
+<img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge"/>
+
+<br/><br/>
+
+💻 **Source Code:** <a href="https://github.com/prathameshsawant6636/Agentledger"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+
+</div>
+
+<br/>
+
 ## 🚀  Projects & Live Demos
 <!-- 🚀 Hackathon Projects & Live Demos Section -->
 
@@ -82,8 +122,6 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 
 </div>
 
-</div>
-
 <br/>
 
 ## 🛠️ Tech Stack
@@ -97,8 +135,19 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
+**Web & Tools**
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
 **Interests**
 
@@ -107,6 +156,29 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 <img src="https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logo=internetarchive&logoColor=white"/>
 <img src="https://img.shields.io/badge/DSA-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=white"/>
 <img src="https://img.shields.io/badge/System%20Design-2575fc?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge"/>
+
+</div>
+
+<br/>
+
+## 🗺️ My Journey
+
+<div align="center">
+
+```text
+2025  ──►  Started BCA at Indira University, Pune
+  │
+  ▼
+2026  ──►  Learning DSA, Java, Python + AI Tools
+  │
+  ▼
+Oct 2026 ──►  Built & shipped AgentLedger 🚀
+  │
+  ▼
+Next  ──►  Real data integration, Claude Code hook, hosted version
+```
 
 </div>
 
@@ -145,6 +217,16 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathameshsawant6636&theme=react-dark&bg_color=0d1117&color=2575fc&line=6a11cb&point=ffffff" width="100%" />
 </div>
+<br/>
+
+## 💭 Quote of the Day
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random quote"/>
+
+</div>
+
 <br/>
 
 ## 🤝 Connect With Me

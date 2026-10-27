@@ -1,4 +1,3 @@
-yes code me he sanke ka data add karke do 
 ## Hi there 👋
 
 <div align="center">
@@ -204,7 +203,20 @@ Next  ──►  Real data integration, Claude Code hook, hosted version
 
 <br/>
 
-## 🐍 Contribution Snake <div align="center"><img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/></div> <br/>  ## 📈 Contribution Graph <div align="center">  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathameshsawant6636&theme=react-dark&bg_color=0d1117&color=2575fc&line=6a11cb&point=ffffff" width="100%" /></div><br/> ## 🤝 Connect With Me <div align="center"> 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
+</div>
+<br/>
+
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/2575fc/prathameshsawant6636" alt="Contribution Graph" width="100%"/>
+</div>
+<br/>
 
 ## 💭 Quote of the Day
 
@@ -216,7 +228,7 @@ Next  ──►  Real data integration, Claude Code hook, hosted version
 
 <br/>
 
-
+## 🤝 Connect With Me
 
 <div align="center">
 

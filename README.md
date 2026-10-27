@@ -206,9 +206,7 @@ Next  ──►  Real data integration, Claude Code hook, hosted version
 
 ## 🐍 Contribution Snake
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/></div>
 
 <br/>
 

@@ -193,11 +193,7 @@ Next  ──►  Real data integration, Claude Code hook, hosted version
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prathameshsawant6636&theme=radical" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathameshsawant6636&theme=radical" width="100%"/>
+<img src="https://streak-stats.demolab.com/?user=prathameshsawant6636&theme=radical" alt="GitHub Streak"/>
 
 </div>
 
@@ -208,14 +204,15 @@ Next  ──►  Real data integration, Claude Code hook, hosted version
 <div align="center">
   <img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
 </div>
-<br/>
 
+<br/>
 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathameshsawant6636&theme=react-dark&bg_color=0d1117&color=2575fc&line=6a11cb&point=ffffff" width="100%" />
+  <img src="https://ghchart.rshah.org/2575fc/prathameshsawant6636" alt="Contribution Graph" width="100%"/>
 </div>
+
 <br/>
 
 ## 💭 Quote of the Day

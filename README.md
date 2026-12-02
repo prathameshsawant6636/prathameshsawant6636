@@ -211,7 +211,6 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 </div>
 <br/>
 
-
 ## 💭 Quote of the Day
 
 <div align="center">

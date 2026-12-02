@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋, I'm Prathamesh Sawant
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 <!-- Typing animation -->
 
 <a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2575FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+build+with+AI+%26+Automation+%F0%9F%A4%96;Building+AgentLedger+%E2%80%94+AI+cost+tracker;Learning+DSA%2C+Java+%26+Python+%F0%9F%93%9A;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2575FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+build+with+AI+%26+Automation+%F0%9F%A4%96;Building+AgentLedger+%E2%80%94+AI+cost+tracker;Contributing+to+open+source+%F0%9F%8C%90;Learning+DSA%2C+Java+%26+Python+%F0%9F%93%9A;Always+learning%2C+always+building" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -44,6 +44,7 @@ fun_fact: I debug better with coffee ☕
 
 * 🌱 I'm currently learning **AI Tools & Automation, DSA, Java, Python, System Design**
 * 🔭 I'm currently building **AgentLedger**, an AI agent cost tracker
+* 🌐 I'm recently contributing to the open-source C++ game project **THE-MULTIVERSE**
 * 👯 I'm looking to collaborate on **open-source AI/Automation projects and DSA practice repositories**
 * 🤔 I'm looking for help with **real-world AI automation projects and system design best practices**
 * 💬 Ask me about **Java, Python, C++, SQL, DSA, AI Automation, Node.js, TypeScript**
@@ -124,6 +125,27 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 
 <br/>
 
+## 🌍 Open Source Contributions
+
+<div align="center">
+
+### 🎮 THE-MULTIVERSE — Console-Based C++ Game Collection
+
+A fun open-source project featuring multiple mini-games, interactive story sections and simple RPG-style battles, built in **C++**. I forked the project and have been contributing improvements, including fixing image paths in the Gallery section and organizing the Screenshots folder.
+
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+<img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/><br/>
+
+💻 **My Fork:** <a href="https://github.com/prathameshsawant6636/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> &nbsp; 🔗 **Original Repo:** <a href="https://github.com/Owenb135/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/Owenb135-THE--MULTIVERSE-2575fc?style=for-the-badge&logo=github&logoColor=white"/> </a>
+
+</div>
+
+<br/>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -158,27 +180,6 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 <img src="https://img.shields.io/badge/System%20Design-2575fc?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-## 🗺️ My Journey
-
-<div align="center">
-
-```text
-2025  ──►  Started BCA at Indira University, Pune
-  │
-  ▼
-2026  ──►  Learning DSA, Java, Python + AI Tools
-  │
-  ▼
-Oct 2026 ──►  Built & shipped AgentLedger 🚀
-  │
-  ▼
-Next  ──►  Real data integration, Claude Code hook, hosted version
-```
 
 </div>
 

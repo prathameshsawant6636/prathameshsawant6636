@@ -211,13 +211,15 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 </div>
 <br/>
 
-## 📈 Contribution Graph
+## 🎮 Contribution Arcade
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/2575fc/prathameshsawant6636" alt="Contribution Graph" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
 </div>
 <br/>
-
 ## 💭 Quote of the Day
 
 <div align="center">

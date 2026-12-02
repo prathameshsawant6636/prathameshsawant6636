@@ -207,8 +207,21 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6a11cb,100:2575fc&height=3&section=header" width="60%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-neon.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-light.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-neon.svg" width="100%"/>
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2575fc,100:6a11cb&height=3&section=header" width="60%"/>
+
+<sub>🐍 Eating my contributions, one commit at a time</sub>
+
 </div>
+
 <br/>
 
 ## 🎮 Contribution Arcade

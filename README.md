@@ -204,25 +204,16 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 
 <br/>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6a11cb,100:2575fc&height=3&section=header" width="60%"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-neon.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-light.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/snake-neon.svg" width="100%"/>
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2575fc,100:6a11cb&height=3&section=header" width="60%"/>
-
-<sub>🐍 Eating my contributions, one commit at a time</sub>
-
-</div>
-
-<br/>
+      # 1) Snake
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-neon.svg?color_snake=%23ff2e97&color_dots=%23161b22,%232a1a5e,%236a11cb,%232575fc,%2300e5ff&color_dot_border=%230d1117&sizeDotBorderRadius=8&sizeDot=14&sizeCell=18
+            dist/snake-light.svg?color_snake=%236a11cb&color_dots=%23ebedf0,%23c6d8ff,%238fb5ff,%232575fc,%231a4fb8&sizeDotBorderRadius=6
 
 ## 🎮 Contribution Arcade
 

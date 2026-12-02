@@ -212,13 +212,6 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 <br/>
 
 
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/2575fc/prathameshsawant6636" alt="Contribution Graph" width="100%"/>
-</div>
-<br/>
-
 ## 💭 Quote of the Day
 
 <div align="center">

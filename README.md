@@ -204,16 +204,12 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 
 <br/>
 
-      # 1) Snake
-      - name: Generate snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/snake-neon.svg?color_snake=%23ff2e97&color_dots=%23161b22,%232a1a5e,%236a11cb,%232575fc,%2300e5ff&color_dot_border=%230d1117&sizeDotBorderRadius=8&sizeDot=14&sizeCell=18
-            dist/snake-light.svg?color_snake=%236a11cb&color_dots=%23ebedf0,%23c6d8ff,%238fb5ff,%232575fc,%231a4fb8&sizeDotBorderRadius=6
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/prathameshsawant6636/prathameshsawant6636/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
+</div>
+<br/>
 
 ## 🎮 Contribution Arcade
 

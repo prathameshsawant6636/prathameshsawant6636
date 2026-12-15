@@ -1,13 +1,6 @@
 ## Hi there 👋, I'm Prathamesh Sawant
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-    <img alt="Prathamesh Sawant: photo and name drawn with contribution squares" src="profile/cards/header-light.svg" width="100%">
-  </picture>
-</div>
-
-<div align="center">
 
 <!-- Animated wave banner -->
 
@@ -33,13 +26,13 @@
 
 <br/>
 
-Hey! I'm a 2nd year BCA student passionate about **AI & Automation**. Currently sharpening my skills in DSA, Java, Python and System Design, and always excited to learn and collaborate on new projects.
+Hey! I'm a 2nd year BCA student passionate about *AI & Automation*. Currently sharpening my skills in DSA, Java, Python and System Design, and always excited to learn and collaborate on new projects.
 
 <br/>
 
 ## 👨‍💻 About Me
 
-```yaml
+yaml
 name: Prathamesh Ramesh Sawant
 role: Computer Science Student (BCA)
 location: Maharashtra, India
@@ -47,16 +40,16 @@ currently_building: AgentLedger (AI agent cost tracker)
 currently_learning: AI Tools, DSA, Java, Python, System Design, TypeScript
 ask_me_about: Java, Python, C++, SQL, DSA, AI Automation, Node.js
 fun_fact: I debug better with coffee ☕
-```
 
-* 🌱 I'm currently learning **AI Tools & Automation, DSA, Java, Python, System Design**
-* 🔭 I'm currently building **AgentLedger**, an AI agent cost tracker
-* 🌐 I'm recently contributing to the open-source C++ game project **THE-MULTIVERSE**
-* 👯 I'm looking to collaborate on **open-source AI/Automation projects and DSA practice repositories**
-* 🤔 I'm looking for help with **real-world AI automation projects and system design best practices**
-* 💬 Ask me about **Java, Python, C++, SQL, DSA, AI Automation, Node.js, TypeScript**
-* 📫 How to reach me: **[prathameshsawantsaegd@gmail.com](mailto:prathameshsawantsaegd@gmail.com)**
-* ⚡ Fun fact: **I turn coffee into code**
+
+* 🌱 I'm currently learning *AI Tools & Automation, DSA, Java, Python, System Design*
+* 🔭 I'm currently building *AgentLedger*, an AI agent cost tracker
+* 🌐 I'm recently contributing to the open-source C++ game project *THE-MULTIVERSE*
+* 👯 I'm looking to collaborate on *open-source AI/Automation projects and DSA practice repositories*
+* 🤔 I'm looking for help with *real-world AI automation projects and system design best practices*
+* 💬 Ask me about *Java, Python, C++, SQL, DSA, AI Automation, Node.js, TypeScript*
+* 📫 How to reach me: *[prathameshsawantsaegd@gmail.com](mailto:prathameshsawantsaegd@gmail.com)*
+* ⚡ Fun fact: *I turn coffee into code*
 
 <br/>
 
@@ -64,8 +57,8 @@ fun_fact: I debug better with coffee ☕
 
 <div align="center">
 
-**Bachelor of Computer Applications (BCA)** at Indira University, Pune
-`2025 — 2028`
+*Bachelor of Computer Applications (BCA)* at Indira University, Pune
+2025 — 2028
 
 </div>
 
@@ -73,9 +66,9 @@ fun_fact: I debug better with coffee ☕
 
 ## 🎯 Currently Open To
 
-* 💼 **Internships** in AI/Automation, backend, or software development
-* 🤝 **Open-source collaboration** on AI, automation & DSA repositories
-* 📚 **Study/DSA practice groups** — Java, Python, C++
+* 💼 *Internships* in AI/Automation, backend, or software development
+* 🤝 *Open-source collaboration* on AI, automation & DSA repositories
+* 📚 *Study/DSA practice groups* — Java, Python, C++
 
 <br/>
 
@@ -107,7 +100,7 @@ Track token usage and cost per project and developer, set monthly budgets, and g
 
 <br/><br/>
 
-💻 **Source Code:** <a href="https://github.com/prathameshsawant6636/Agentledger"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+💻 *Source Code:* <a href="https://github.com/prathameshsawant6636/Agentledger"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
 </div>
 
@@ -120,13 +113,13 @@ Track token usage and cost per project and developer, set monthly budgets, and g
 
 ### 🌐 Currency Converter Web App
 
-A responsive web application built using **HTML, CSS & JavaScript** for real-time currency conversion.
+A responsive web application built using *HTML, CSS & JavaScript* for real-time currency conversion.
 
-🚀 **Live Demo:** <a href="https://currencyx-trust-layer-alpha.vercel.app" target="_blank"> <img src="https://img.shields.io/badge/Visit%20Live%20Project-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/> </a>
+🚀 *Live Demo:* <a href="https://currencyx-trust-layer-alpha.vercel.app" target="_blank"> <img src="https://img.shields.io/badge/Visit%20Live%20Project-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/> </a>
 
 <br/><br/>
 
-💻 **Source Code:** <a href="https://github.com/prathameshsawant6636/currencyx-trust-layer"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+💻 *Source Code:* <a href="https://github.com/prathameshsawant6636/currencyx-trust-layer"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
 </div>
 
@@ -138,7 +131,7 @@ A responsive web application built using **HTML, CSS & JavaScript** for real-tim
 
 ### 🎮 THE-MULTIVERSE — Console-Based C++ Game Collection
 
-A fun open-source project featuring multiple mini-games, interactive story sections and simple RPG-style battles, built in **C++**. I forked the project and have been contributing improvements, including fixing image paths in the Gallery section and organizing the Screenshots folder.
+A fun open-source project featuring multiple mini-games, interactive story sections and simple RPG-style battles, built in *C++*. I forked the project and have been contributing improvements, including fixing image paths in the Gallery section and organizing the Screenshots folder.
 
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
 <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white"/>
@@ -147,7 +140,7 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 
 <br/><br/>
 
-💻 **My Fork:** <a href="https://github.com/prathameshsawant6636/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> &nbsp; 🔗 **Original Repo:** <a href="https://github.com/Owenb135/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/Owenb135-THE--MULTIVERSE-2575fc?style=for-the-badge&logo=github&logoColor=white"/> </a>
+💻 *My Fork:* <a href="https://github.com/prathameshsawant6636/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> &nbsp; 🔗 *Original Repo:* <a href="https://github.com/Owenb135/THE-MULTIVERSE"> <img src="https://img.shields.io/badge/Owenb135-THE--MULTIVERSE-2575fc?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
 </div>
 
@@ -157,7 +150,7 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 
 <div align="center">
 
-**Languages**
+*Languages*
 
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
@@ -168,7 +161,7 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 
-**Web & Tools**
+*Web & Tools*
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
@@ -178,7 +171,7 @@ A fun open-source project featuring multiple mini-games, interactive story secti
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
-**Interests**
+*Interests*
 
 <img src="https://img.shields.io/badge/AI%20Tools-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
@@ -227,7 +220,6 @@ A fun open-source project featuring multiple mini-games, interactive story secti
   </picture>
 </div>
 <br/>
-
 ## 💭 Quote of the Day
 
 <div align="center">

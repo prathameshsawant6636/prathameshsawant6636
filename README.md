@@ -1,6 +1,13 @@
 ## Hi there 👋, I'm Prathamesh Sawant
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+    <img alt="Prathamesh Sawant: photo and name drawn with contribution squares" src="profile/cards/header-light.svg" width="100%">
+  </picture>
+</div>
+
+<div align="center">
 
 <!-- Animated wave banner -->
 
@@ -220,6 +227,7 @@ A fun open-source project featuring multiple mini-games, interactive story secti
   </picture>
 </div>
 <br/>
+
 ## 💭 Quote of the Day
 
 <div align="center">
